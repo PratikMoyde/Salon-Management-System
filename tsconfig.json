@@ -4,6 +4,7 @@
     "outDir": "dist",
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
+    "customConditions": ["import"],
     "target": "ES2022",
     "lib": ["ES2022"],
     "types": ["node"],
